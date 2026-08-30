@@ -10,13 +10,13 @@ MyTab 提供了基于 **Git（GitHub / Gitee）** 的轻量级、去中心化数
     - [方案 A：仓库级私人令牌（更安全·推荐）](#方案-a仓库级私人令牌更安全推荐)
     - [方案 B：全局私人令牌（支持扩展内一键自动建仓）](#方案-b全局私人令牌支持扩展内一键自动建仓)
   - [1.2 在 MyTab 中完成 Gitee 同步绑定](#12-在-mytab-中完成-gitee-同步绑定)
-    - [方式 1：极简代码片段模式 (Gist)](#方式-1极简代码片段模式-gist)
-    - [方式 2：自定义仓库模式 (Repo)](#方式-2自定义仓库模式-repo)
+    - [方式 1：代码片段模式 (Gist)](#方式-1代码片段模式-gist)
+    - [方式 2：私有仓库模式](#方式-2私有仓库模式)
 - [二、GitHub 配置指南](#二github-配置指南)
   - [2.1 申请 GitHub Personal Access Token](#21-申请-github-personal-access-token)
   - [2.2 在 MyTab 中完成 GitHub 同步绑定](#22-在-mytab-中完成-github-同步绑定)
-    - [方式 1：极简代码片段模式 (Gist)](#方式-1极简代码片段模式-gist-1)
-    - [方式 2：自定义仓库模式 (Repo)](#方式-2自定义仓库模式-repo-1)
+    - [方式 1：GitHub Gist模式](#方式-1github-gist模式)
+    - [方式 2：私有仓库模式](#方式-2私有仓库模式-1)
 - [三、数据上传、恢复与自动同步操作](#三数据上传恢复与自动同步操作)
 - [四、常见问题与安全提示 (FAQ)](#四常见问题与安全提示-faq)
 
@@ -87,18 +87,17 @@ Gitee 服务器位于国内，网络连接稳定且速度极快，推荐国内�
 
 打开 MyTab ➔ 点击右上角 **「设置」** 图标 ➔ 切换到 **「同步」** 标签 ➔ 选择 **「Git 仓库备份」** ➔ 开启开关并选择 **Gitee**。
 
-#### 方式 1：极简代码片段模式 (Gist)
+#### 方式 1：代码片段模式 (Gist)
 * 适合不需要管理仓库文件的极简用户。
-* 切换到 **「极简代码片段」** 模式。
+* 切换到 **「代码片段」** 模式。
 * 粘贴您的 Gitee 私人令牌（需拥有 `gists` 权限）。
 * 点击 **「智能连接」**，插件将自动为您创建专属私有 Gist 并完成绑定。
 
-Gitee 极简代码片段模式设置
+Gitee 代码片段模式设置
+<img width="531" height="751" alt="代码片段模式" src="https://github.com/user-attachments/assets/9e405c00-c0da-4e1f-80df-b08ea75bc8c0" />
 
-<img width="556" height="762" alt="Gitee 极简代码片段模式设置" src="https://github.com/user-attachments/assets/82cf8b42-e8d1-4f6f-86e5-9e93c8b92361" />
 
-
-#### 方式 2：自定义仓库模式 (Repo)
+#### 方式 2：私有仓库模式
 * 适合希望把备份作为独立 Git 仓库管理的用户。
 * 切换到 **「自定义仓库 (高级)」** 模式。
 * **Personal Access Token (PAT)**：粘贴申请的 Gitee 令牌。
@@ -108,10 +107,9 @@ Gitee 极简代码片段模式设置
 * 点击 **「验证并连接」**（若留空系统将自动为您创建专属私有仓库）。
 * 目标分支默认为 `master`，备份文件路径默认为 `mytab-backup.json`。
 
-Gitee 自定义仓库模式设置
+Gitee 私有仓库模式设置
 
-<img width="544" height="921" alt="Gitee 自定义仓库模式设置" src="https://github.com/user-attachments/assets/f10a4e73-1e10-48cc-9d30-bdc9597c28c5" />
-
+<img width="529" height="923" alt="私有仓库模式" src="https://github.com/user-attachments/assets/8322921d-1201-4245-921b-8c837d66653b" />
 
 ---
 
@@ -164,26 +162,24 @@ Gitee 自定义仓库模式设置
 
 打开 MyTab ➔ **「设置」** ➔ **「同步」** ➔ **「Git 仓库备份」** ➔ 托管平台选择 **GitHub**。
 
-#### 方式 1：极简代码片段模式 (Gist)
-* 切换到 **「极简代码片段」** 模式。
+#### 方式 1：GitHub Gist模式
+* 切换到 **「GitHub Gist」** 模式。
 * 粘贴以 `ghp_` 开头的 GitHub Token。
 * 点击 **「智能连接」**，插件会自动创建或关联私有 Gist。
 
-GitHub 极简代码片段设置
+GitHub Gist设置
 
-<img width="529" height="753" alt="GitHub 极简代码片段设置" src="https://github.com/user-attachments/assets/5a440aee-bb78-4f08-8b4c-3111fcb74816" />
+<img width="522" height="758" alt="GitHub Gist" src="https://github.com/user-attachments/assets/9da875fe-700b-4292-bf63-ad198fc8a392" />
 
-
-#### 方式 2：自定义仓库模式 (Repo)
-* 切换到 **「自定义仓库 (高级)」** 模式。
+#### 方式 2：私有仓库模式
+* 切换到 **「私有仓库」** 模式。
 * 粘贴 GitHub Token。
 * 仓库地址可留空后点击 **「验证并连接」**（自动创建私有仓库 `MyTab-Data-Backup`），也可以填入已有仓库。
 * 目标分支默认为 `main`，文件路径默认为 `mytab-backup.json`。
 
-GitHub 自定义仓库设置
+GitHub 私有仓库设置
 
-<img width="528" height="919" alt="GitHub 自定义仓库设置" src="https://github.com/user-attachments/assets/407bf5b9-9492-480f-902c-b73f7be16869" />
-
+<img width="527" height="919" alt="私有仓库" src="https://github.com/user-attachments/assets/3136dca1-aaec-4385-b9ff-dac8b714e94d" />
 
 ---
 
