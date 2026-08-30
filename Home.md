@@ -95,7 +95,7 @@ Gitee 服务器位于国内，网络连接稳定且速度极快，推荐国内�
 
 Gitee 极简代码片段模式设置
 
-<img width="536" height="875" alt="Gitee 极简代码片段模式设置" src="https://github.com/user-attachments/assets/b9c6b12f-802a-4564-99fd-d69bd635e072" />
+<img width="556" height="762" alt="Gitee 极简代码片段模式设置" src="https://github.com/user-attachments/assets/82cf8b42-e8d1-4f6f-86e5-9e93c8b92361" />
 
 
 #### 方式 2：自定义仓库模式 (Repo)
@@ -110,7 +110,7 @@ Gitee 极简代码片段模式设置
 
 Gitee 自定义仓库模式设置
 
-<img width="566" height="1032" alt="Gitee 自定义仓库模式设置" src="https://github.com/user-attachments/assets/e6c5e124-2ba8-4e17-ba2a-91874b18b7d4" />
+<img width="544" height="921" alt="Gitee 自定义仓库模式设置" src="https://github.com/user-attachments/assets/f10a4e73-1e10-48cc-9d30-bdc9597c28c5" />
 
 
 ---
@@ -171,7 +171,8 @@ Gitee 自定义仓库模式设置
 
 GitHub 极简代码片段设置
 
-<img width="546" height="832" alt="GitHub 极简代码片段设置" src="https://github.com/user-attachments/assets/b831d8fd-c908-4d01-bac9-4ab47e6c976e" />
+<img width="529" height="753" alt="GitHub 极简代码片段设置" src="https://github.com/user-attachments/assets/5a440aee-bb78-4f08-8b4c-3111fcb74816" />
+
 
 #### 方式 2：自定义仓库模式 (Repo)
 * 切换到 **「自定义仓库 (高级)」** 模式。
@@ -181,7 +182,7 @@ GitHub 极简代码片段设置
 
 GitHub 自定义仓库设置
 
-<img width="300" alt="GitHub 自定义仓库设置" src="https://github.com/user-attachments/assets/3ebf658c-eec2-448c-a27c-5e0cb8569b61" />
+<img width="528" height="919" alt="GitHub 自定义仓库设置" src="https://github.com/user-attachments/assets/407bf5b9-9492-480f-902c-b73f7be16869" />
 
 
 ---
